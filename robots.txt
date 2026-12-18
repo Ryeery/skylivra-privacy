@@ -1,0 +1,5 @@
+# Not: GitHub Pages proje sitesinde bu dosya /skylivra-privacy/robots.txt adresinde durur; arama motorları yalnız
+# alan adının kökündeki robots.txt'yi okur (ryeery.github.io deposu). Sitemap satırı oraya da eklenebilir.
+User-agent: *
+Allow: /
+Sitemap: https://ryeery.github.io/skylivra-privacy/sitemap.xml
